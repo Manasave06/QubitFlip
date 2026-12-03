@@ -1,0 +1,5 @@
+qiskit
+qiskit-aer
+matplotlib
+streamlit
+pandas
